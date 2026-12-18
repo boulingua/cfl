@@ -1,5 +1,5 @@
 ---
-title: Materialien
+title: "Materialien · Coming soon"
 page_type: section
 layout: list
 ---

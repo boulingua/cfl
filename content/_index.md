@@ -1,13 +1,15 @@
 ---
-title: Chinesisch lernen
+title: "Chinesisch lernen · Coming soon"
 page_type: section
 ---
 
-Dieser Kurs befindet sich im Aufbau. Es gibt noch keine veröffentlichten
-Unterrichtseinheiten, Prüfungen oder Hörmaterialien.
+Dieser Kurs ist in Vorbereitung. Unterrichtseinheiten, Prüfungen und Downloads
+bleiben bis zur fachlichen Freigabe zurückgestellt.
 
-Geplant sind differenzierte Aufgaben, Materialien zum Herunterladen und
-nachvollziehbare Lernziele. [Zum Kursstand](about/) · [Zu den Materialien](materials/)
+[Zum Kursstand](about/)
 
-Bereits vorhandene Kurse: [Englisch](https://boulingua.github.io/efl/),
-[Französisch](https://boulingua.github.io/fle/) und [Deutsch](https://boulingua.github.io/daf/).
+## Schon verfügbar
+
+[Englisch lernen](https://boulingua.github.io/efl/) ·
+[Deutsch lernen](https://boulingua.github.io/daf/) ·
+[Französisch lernen](https://boulingua.github.io/fle/)

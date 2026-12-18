@@ -1,5 +1,5 @@
 ---
-title: Kursstand
+title: "Kursstand · Coming soon"
 page_type: section
 ---
 
