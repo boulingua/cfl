@@ -36,3 +36,13 @@
 .content .card-grid .card h3 { margin-block-start: 0; }
 .content .card-grid .card p { text-align: start; }
 @media print { .selfcheck, details[data-role="key"] { display: none !important; } }
+
+.practice-notice .course-review { margin-block: .2em; }
+.practice-notice .course-method summary {
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.practice-notice .course-method p { margin-block: .55em; }
+html:is([data-explanations=ar],[data-explanations=fa]) .practice-notice { direction: rtl; text-align: start; }

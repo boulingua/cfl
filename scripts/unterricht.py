@@ -377,6 +377,10 @@ def pages():
         write('static/lesetexte.json',json.dumps(passages,ensure_ascii=False))
     intro=f"""**Offene Übungsfassung** · [Schrift und Sprachhilfe](/einstieg/) · [Lernhilfen](/hilfe/) · [Materialien](/materials/) · [Suche](/search/)
 
+**DaF, EFL und FLE sind redaktionell geprüft. Diese Sprachfassung ist noch in Prüfung.**
+
+Für die weiteren Kurse wurden Unterrichtssituationen und Aufgaben aus den Originalkursen auf andere Sprachen übertragen. Bei der Bearbeitung kamen maschinelle Übersetzung und lokal betriebene Sprachmodelle zum Einsatz. Das Vorgehen orientiert sich an der bei CTTIR beschriebenen Arbeitsweise, die auch den KISSKI-Dienst der GWDG umfasst.
+
 Wähle eine Stufe oder einen Jahrgang. Zu jedem Lesetext gehören Übungen, Folien, Lernblätter und eine eigene Prüfungsübung mit Lösungen. Die Niveaustufen dienen zur Orientierung. Sprachliche und pädagogische Prüfung sowie Unterrichtserprobung stehen aus.
 """
     if LATIN: intro+='\nDie Stufen ordnen Lesetexte und Übersetzungsaufgaben. Die modernen Situationen sind neulateinische Bearbeitungen. B2 und C1 sind Vertiefungen mit gesonderten Teilaufgaben für den B1-Kern. Das Profil für klassische Sprachen umfasst hier A1 bis B1. Ein Latinumsnachweis ist damit nicht verbunden.\n'
@@ -413,6 +417,8 @@ Die Aufgaben stehen auf Deutsch. Bearbeite sie zuerst ohne Lösung und öffne da
 [Alle 20 Kurse als SQLite-Datei](/lab/{CODE}.sqlite) · [Boulingua Lab](https://github.com/boulingua/boulinguaLab). Für den Import ist eine App-Version erforderlich, die den Prüfwert dieses Kurses kennt. Die Lückenübungen auf den Kursseiten kannst du ohne Installation verwenden. Deine Eingaben bleiben im Browser.
 
 ## Material und Herkunft
+
+[CTTIR](https://github.com/CTTIR/website/blob/fb0651833b78987094fe3e8bc681436b101af454/README.md#use-of-llm-tools) · [KISSKI / GWDG](https://kisski.gwdg.de/leistungen/2-02-llm-service/)
 
 Die Schulsituationen beruhen auf [DaF]({src('daf/scripts/schule/unterricht.txt')}), die Niveaueinheiten auf den [englischen Kursen]({src('efl/content')}). Übersetzungen und Aufgaben sind für diesen Kurs bearbeitet. Die [Zeichnungen]({src('illustrations/plates.json')}) begleiten die Lernblätter. Alle drei Vorlagen stammen von S. Le Boulanger, Boulingua, und stehen unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

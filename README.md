@@ -19,6 +19,12 @@ Die Daten in kurs.json enthalten Quellverweise, Zieltexte, Arbeitsaufträge, Sch
 
 ## Herkunft und Lizenz
 
+**DaF, EFL und FLE sind redaktionell geprüft. Diese Sprachfassung ist noch in Prüfung.**
+
+Für die weiteren Kurse wurden Unterrichtssituationen und Aufgaben aus den Originalkursen auf andere Sprachen übertragen. Bei der Bearbeitung kamen maschinelle Übersetzung und lokal betriebene Sprachmodelle zum Einsatz. Das Vorgehen orientiert sich an der bei CTTIR beschriebenen Arbeitsweise, die auch den KISSKI-Dienst der GWDG umfasst.
+
+[CTTIR](https://github.com/CTTIR/website/blob/fb0651833b78987094fe3e8bc681436b101af454/README.md#use-of-llm-tools) · [KISSKI / GWDG](https://kisski.gwdg.de/leistungen/2-02-llm-service/)
+
 Die jeweilige Quelle ist in der Einheit verlinkt. Lesetexte, Aufgaben und Layout wurden angepasst. [Illustrationen](https://github.com/boulingua/illustrations), Texte und Bearbeitungen von S. Le Boulanger · Boulingua · CC BY-SA 4.0. Code unter MIT. Hinweise in LICENSE, LICENSE-CONTENT.md und NOTICE.md.
 
 ## Digitale Ausgabe

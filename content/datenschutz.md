@@ -58,8 +58,7 @@ Vorgang auf:
   Maßnahmen,
 - **Art. 6 Abs. 1 lit. f DSGVO** — berechtigte Interessen
   (insbesondere stabiler Betrieb, Sicherheit, statistische
-  Reichweitenmessung, urheberrechtliche
-  Vergütungsansprüche).
+  Reichweitenmessung).
 
 ### Empfänger und Übermittlung in Drittländer
 
@@ -187,37 +186,11 @@ einen täglich wechselnden, gesalzenen Hash gezählt. Rechtsgrundlage ist
 Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer datensparsamen,
 anonymen Reichweitenmessung).
 
-### VG Wort Zählpixel (Standard)
+### VG WORT
 
-Auf einzelnen, kennzeichenpflichtig angemeldeten Inhaltsseiten
-wird ein sogenanntes **Zählpixel** der Verwertungsgesellschaft
-WORT eingebunden:
-
-**Verwertungsgesellschaft WORT (VG WORT)**\
-Untere Weidenstraße 5\
-81543 München\
-Deutschland\
-<https://www.vgwort.de/>
-
-Zweck der Einbindung ist die Erfassung statistischer Kennzahlen
-zur Berechnung von Vergütungsansprüchen gemäß § 53 UrhG bzw. im
-Rahmen des METIS-Programms (Meldung von Texten im Internet).
-
-Eingebunden wird ein 1×1-Pixel-Bild, das von einem Server der
-VG Wort geladen wird. **Es werden keine Cookies gesetzt.** Zur
-Erkennung mehrfacher Aufrufe innerhalb einer Sitzung wird die
-IP-Adresse durch VG Wort **mittels SHA-256 gehasht und gekürzt**;
-eine Re-Identifikation einzelner Nutzerinnen und Nutzer ist VG
-Wort nach eigener Auskunft technisch nicht möglich.
-
-Die Verarbeitung erfolgt auf Servern der VG Wort in
-**Deutschland**. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f
-DSGVO — berechtigtes Interesse der Autorin an einer
-ordnungsgemäßen Wahrnehmung urheberrechtlicher
-Vergütungsansprüche.
-
-Weitere Informationen:
-<https://www.vgwort.de/datenschutz.html>
+Diese Sprachfassung enthält keine Zählmarken der VG WORT. Auf den
+verlinkten Originalkursseiten für DaF, EFL und FLE können einzelne
+Texte eine Zählmarke enthalten.
 
 ### Sprache der Erläuterungen
 

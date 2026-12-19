@@ -22,7 +22,7 @@ vgwort:
   hub_exclusions:
   - /
   - /materials/
-  expect_empty: false
+  expect_empty: true
 materials: committed
 templates:
   selection: layout

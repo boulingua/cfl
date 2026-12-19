@@ -9,6 +9,10 @@ page_type: section
 {{< lead >}}
 **Offene Übungsfassung** · [Schrift und Sprachhilfe](/einstieg/) · [Lernhilfen](/hilfe/) · [Materialien](/materials/) · [Suche](/search/)
 
+**DaF, EFL und FLE sind redaktionell geprüft. Diese Sprachfassung ist noch in Prüfung.**
+
+Für die weiteren Kurse wurden Unterrichtssituationen und Aufgaben aus den Originalkursen auf andere Sprachen übertragen. Bei der Bearbeitung kamen maschinelle Übersetzung und lokal betriebene Sprachmodelle zum Einsatz. Das Vorgehen orientiert sich an der bei CTTIR beschriebenen Arbeitsweise, die auch den KISSKI-Dienst der GWDG umfasst.
+
 Wähle eine Stufe oder einen Jahrgang. Zu jedem Lesetext gehören Übungen, Folien, Lernblätter und eine eigene Prüfungsübung mit Lösungen. Die Niveaustufen dienen zur Orientierung. Sprachliche und pädagogische Prüfung sowie Unterrichtserprobung stehen aus.
 
 {{< /lead >}}

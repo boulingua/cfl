@@ -5,9 +5,23 @@
   <aside class="container practice-notice" aria-label="Offene Übungsfassung" data-pagefind-ignore="all">
     <strong>Offene Übungsfassung</strong>
     <p>Bearbeiten Sie zuerst die Aufgaben. Die Lösungen sind öffentlich. Die Sprachfassung wird noch geprüft. Die Punktzahl gilt für diese Übung. Sie belegt keine GER-Stufe. Lehrkräfte sollten Zeitbedarf und Bewertung vorab prüfen.</p>
+
+    <div class="course-review">DaF, EFL und FLE sind redaktionell geprüft. Diese Sprachfassung ist noch in Prüfung.</div>
+    <details class="course-method">
+      <summary>Herkunft und Prüfung</summary>
+      <p>Für die weiteren Kurse wurden Unterrichtssituationen und Aufgaben aus den Originalkursen auf andere Sprachen übertragen. Bei der Bearbeitung kamen maschinelle Übersetzung und lokal betriebene Sprachmodelle zum Einsatz. Das Vorgehen orientiert sich an der bei CTTIR beschriebenen Arbeitsweise, die auch den KISSKI-Dienst der GWDG umfasst.</p>
+      <a href="{{ "about/" | relURL }}">Herkunft und Prüfung</a> · <a href="https://github.com/CTTIR/website/blob/fb0651833b78987094fe3e8bc681436b101af454/README.md#use-of-llm-tools">CTTIR</a> · <a href="https://kisski.gwdg.de/leistungen/2-02-llm-service/">KISSKI / GWDG</a>
+    </details>
   </aside>
   {{ else }}
-  <aside class="container practice-notice" data-pagefind-ignore="all"><strong>Offene Übungsfassung</strong> · Sprachliche und pädagogische Prüfung stehen aus.</aside>
+  <aside class="container practice-notice" data-pagefind-ignore="all"><strong>Offene Übungsfassung</strong>
+    <div class="course-review">DaF, EFL und FLE sind redaktionell geprüft. Diese Sprachfassung ist noch in Prüfung.</div>
+    <details class="course-method">
+      <summary>Herkunft und Prüfung</summary>
+      <p>Für die weiteren Kurse wurden Unterrichtssituationen und Aufgaben aus den Originalkursen auf andere Sprachen übertragen. Bei der Bearbeitung kamen maschinelle Übersetzung und lokal betriebene Sprachmodelle zum Einsatz. Das Vorgehen orientiert sich an der bei CTTIR beschriebenen Arbeitsweise, die auch den KISSKI-Dienst der GWDG umfasst.</p>
+      <a href="{{ "about/" | relURL }}">Herkunft und Prüfung</a> · <a href="https://github.com/CTTIR/website/blob/fb0651833b78987094fe3e8bc681436b101af454/README.md#use-of-llm-tools">CTTIR</a> · <a href="https://kisski.gwdg.de/leistungen/2-02-llm-service/">KISSKI / GWDG</a>
+    </details>
+  </aside>
   {{ end }}
   {{/* Exclude answer text even from search result excerpts. */}}
   {{ $page := partial "page.html" . }}
