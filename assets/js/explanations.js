@@ -70,7 +70,7 @@
   const source = new WeakMap();
   const skip = "script,style,pre,code,kbd,textarea,svg,math,noscript,audio,video,blockquote,.tl," +
     ".pair-text,.worldmap-tip,[translate=no],[contenteditable=true]," +
-    "option:not([value]),.heading-link,mark,canvas,.pagefind-ui__result-excerpt";
+    "option:not([value]),.heading-link,mark,canvas,.pagefind-ui__result-excerpt,.pf-result-excerpt,.character-matches li p";
   const legal = /\/(?:impressum|datenschutz|haftungsausschluss|legal|privacy|disclaimer)(?:\/|$)/.test(location.pathname);
   const originalPractice = "article .dialogue,article .transcript,article .audio-transcript," +
     "article .table-scroll td,article em,article q,article [data-role=key] li,article .callout-collapsible li";
@@ -90,6 +90,44 @@
   let serial = 0;
   let observer;
   const pending = new Map();
+  // The index uses the source language. Keep its dynamic controls in the
+  // selected explanation language and distinguish the two search methods.
+  const searchPage = document.querySelector("pagefind-input");
+  const searchLabels = {
+    en: ["Search", "Results appear as you type", "Clear", "Full-text matches", "Reading passages", "Show more", "Reading search unavailable. Use the full-text results below."],
+    de: ["Suche", "Ergebnisse erscheinen während der Eingabe", "Löschen", "Volltexttreffer", "Lesetexte", "Mehr anzeigen", "Die Textsuche ist gerade nicht verfügbar. Nutze die Volltextsuche unten."],
+    fr: ["Rechercher", "Les résultats apparaissent pendant la saisie", "Effacer", "Résultats en texte intégral", "Textes de lecture", "Afficher plus", "Recherche dans les textes indisponible. Consultez les résultats ci-dessous."],
+    zh: ["搜索", "输入时显示搜索结果", "清除", "全文搜索结果", "阅读材料", "显示更多", "暂时无法搜索阅读材料，请使用下方的全文搜索。"]
+  };
+  function searchLabel(node, key, token) {
+    if (!searchPage) return;
+    const el = key ? node : node.parentElement;
+    const words = searchLabels[active];
+    if (el.closest("pagefind-input")) {
+      if (el.matches(".pf-input-clear")) return words[2];
+      if (el.matches("span[data-pf-sr-hidden]")) return words[1];
+      if (key === "placeholder" || key === "aria-label" || el.matches("label")) return words[0];
+    }
+    if (el.matches(".pf-results") && key === "aria-label") return words[3];
+    if (el.matches(".pf-summary")) {
+      const match = /^(\d+) (?:résultats?|Ergebnis(?:se)?|results?)\b/iu.exec(token);
+      if (match) return words[3] + " · " + match[1];
+      if (/^(?:Keine Ergebnisse für|Pas de résultat pour|No results for) /iu.test(token))
+        return words[3] + " · 0";
+    }
+    if (!el.closest(".character-matches")) return;
+    if (el.id === "character-heading") return words[4];
+    if (el.matches("button")) return words[5];
+    if (el.matches("[role=status]")) {
+      const count = /^(\d+) von (\d+) Treffern/.exec(token);
+      if (count) return words[4] + " · " + count[1] + " / " + count[2];
+      if (token.startsWith("Die Zeichenfolgensuche")) return words[6];
+    }
+    if (el.matches("a") && dictionary) {
+      const title = /^(.*? · )((?:Einheit|Prüfungsübung) \d+ · .+)$/.exec(token);
+      if (title && Object.hasOwn(dictionary, title[2])) return title[1] + dictionary[title[2]];
+    }
+  }
   function replace(node, key) {
     const text = key ? node.getAttribute(key) : node.data;
     if (!text || !text.trim()) return;
@@ -101,7 +139,8 @@
       record.set(key, item);
     }
     const token = normalize(item.original);
-    const value = dictionary && Object.hasOwn(dictionary, token) ? dictionary[token] : null;
+    const value = searchLabel(node, key, token) ??
+      (dictionary && Object.hasOwn(dictionary, token) ? dictionary[token] : null);
     const result = value ? item.original.replace(/\S(?:[\s\S]*\S)?/u, () => value) : item.original;
     if (result !== text) {
       if (key) node.setAttribute(key, result);
@@ -127,7 +166,7 @@
       attributes:true, attributeFilter:attributes});
   }
   observer = new MutationObserver(changes => {
-    if (!dictionary) return;
+    if (!dictionary && !searchPage) return;
     observer.disconnect();
     for (const change of changes) {
       if (change.type === "childList") {
