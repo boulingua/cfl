@@ -44,5 +44,7 @@
   text-decoration: underline;
   text-underline-offset: .18em;
 }
+/* Links inside a closed disclosure cannot finish theme transitions. */
+.practice-notice .course-method a { transition: none; }
 .practice-notice .course-method p { margin-block: .55em; }
 html:is([data-explanations=ar],[data-explanations=fa]) .practice-notice { direction: rtl; text-align: start; }
