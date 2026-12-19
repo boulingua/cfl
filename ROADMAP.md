@@ -1,3 +1,6 @@
+> **19. Dezember 2026 · [Aktueller Stand](HANDOVER.md)**
+> 20 Kurse, 240 Einheiten und 240 Prüfungsübungen sind als offene Übungsfassung verfügbar. Ältere Bestandszahlen und Installationshinweise unten dokumentieren frühere Entwicklungsstände. Für den Build gilt die [aktuelle Anleitung](README.md).
+
 > **Implementation update — 30 October 2026.** A runnable development site and
 > `curriculum.yml` now exist. The current framework version is 1.2.0. Use the
 > shared `kit` commands and `README.md` for setup; `pagegen`, `slidegen`,

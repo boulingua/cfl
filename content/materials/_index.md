@@ -1,9 +1,11 @@
 ---
-title: "Materialien · Coming soon"
+title: Materialien
+author: S. Le Boulanger
 page_type: section
-layout: list
+layout: material-discovery
+description: Chinesisch · Die Liste und das Netzwerk zeigen die Einheiten mit den zugehörigen Unterrichtsmaterialien.
 ---
 
-Für diesen Kurs sind noch keine Unterrichtsmaterialien veröffentlicht.
-Sobald geprüfte Einheiten vorliegen, erscheinen hier die zugehörigen
-Präsentationen, Arbeitsblätter und verfügbaren Aufnahmen.
+[Alle Foliensätze](/materials/presentations/) · [Alle Lernblätter](/materials/worksheets/) · [Alle Kurse](/)
+
+Öffne eine Einheit für die Fassung mit Lösungen. Die Prüfungsübung hat eigene Druckfassungen für Lernende und Lehrkräfte. Die Materialien gehören zur offenen Übungsfassung.

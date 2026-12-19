@@ -12,15 +12,22 @@ chrome_language: de
 band_default: II
 milestone: M0
 gates:
-  network_graph: false
-  pagefind: false
+  network_graph: true
+  pagefind: true
   bildungsplan: false
   curriculum: warn
 vgwort:
-  registry: vgwort/marks.yaml
+  registry: data/vgwort.yaml
   url_lock: vgwort/url-lock-provisional.csv
   hub_exclusions:
   - /
   - /materials/
   expect_empty: false
 materials: committed
+templates:
+  selection: layout
+  local:
+  - _default/catalogue.html
+  - _default/material-discovery.html
+  - _default/materials-list.html
+  - _default/practice.html

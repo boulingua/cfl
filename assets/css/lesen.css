@@ -1,0 +1,38 @@
+.content .tl {
+  font-size: 1.15em;
+  line-height: 1.8;
+  padding: .8em 1em;
+  border-inline-start: .22em solid var(--boulingua-accent);
+  background: color-mix(in srgb, var(--boulingua-accent) 7%, transparent);
+  overflow-wrap: anywhere;
+}
+.tl[dir="rtl"] { font-family: "Noto Naskh Arabic", "Geeza Pro", Tahoma, serif; text-align: start; unicode-bidi: isolate; }
+.tl:lang(zh) { font-family: "Noto Sans CJK SC", "PingFang SC", sans-serif; }
+.tl:lang(ja) { font-family: "Noto Sans CJK JP", "Hiragino Kaku Gothic ProN", sans-serif; }
+.content h1, .content h2, .content h3, .content p, .content a { overflow-wrap: anywhere; }
+.practice-notice { font-size: .95em; border-block-end: 1px solid var(--boulingua-accent); padding-block: .8em; }
+.content .callout summary { cursor: pointer; }
+.content :is(h1,h2,h3) { text-wrap: balance; }
+.selfcheck { display: none; }
+.selfcheck.enabled {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  padding: 1.6rem;
+  background: color-mix(in srgb, var(--boulingua-accent) 7%, transparent);
+}
+.selfcheck label, .selfcheck output { flex-basis: 100%; }
+.selfcheck input, .selfcheck button {
+  font: inherit;
+  padding: .6rem 1rem;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  border-radius: .4rem;
+}
+.selfcheck button { cursor: pointer; font-weight: bold; }
+.selfcheck input { flex: 1; min-inline-size: 0; }
+.selfcheck :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.content .card-grid .card h3 { margin-block-start: 0; }
+.content .card-grid .card p { text-align: start; }
+@media print { .selfcheck, details[data-role="key"] { display: none !important; } }

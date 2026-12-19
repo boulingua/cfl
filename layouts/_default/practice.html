@@ -1,0 +1,17 @@
+{{ define "title" }}{{ .Title }} · {{ .Site.Title }}{{ end }}
+{{ define "content" }}
+  <div style="width:100%;min-width:0">
+  {{ if eq .Params.page_type "exam" }}
+  <aside class="container practice-notice" aria-label="Offene Übungsfassung" data-pagefind-ignore="all">
+    <strong>Offene Übungsfassung</strong>
+    <p>Bearbeiten Sie zuerst die Aufgaben. Die Lösungen sind öffentlich. Die Sprachfassung wird noch geprüft. Die Punktzahl gilt für diese Übung. Sie belegt keine GER-Stufe. Lehrkräfte sollten Zeitbedarf und Bewertung vorab prüfen.</p>
+  </aside>
+  {{ else }}
+  <aside class="container practice-notice" data-pagefind-ignore="all"><strong>Offene Übungsfassung</strong> · Sprachliche und pädagogische Prüfung stehen aus.</aside>
+  {{ end }}
+  {{/* Exclude answer text even from search result excerpts. */}}
+  {{ $page := partial "page.html" . }}
+  {{ replace $page `data-role="key"` `data-role="key" data-pagefind-ignore="all"` | safeHTML }}
+  {{ partial "posts/math.html" . }}
+  </div>
+{{ end }}
